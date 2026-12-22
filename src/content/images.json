@@ -127,6 +127,24 @@
       }
     ]
   },
+  "crimson-figure": {
+    "width": 926,
+    "height": 1800,
+    "sources": [
+      {
+        "src": "/art/crimson-figure-480.882e2960.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/crimson-figure-800.2d19aef1.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/crimson-figure-926.2a517539.webp",
+        "width": 926
+      }
+    ]
+  },
   "doorway": {
     "width": 1500,
     "height": 870,
@@ -185,6 +203,28 @@
       },
       {
         "src": "/art/flowers-1438.92f12464.webp",
+        "width": 1438
+      }
+    ]
+  },
+  "flowers-figure": {
+    "width": 1438,
+    "height": 1800,
+    "sources": [
+      {
+        "src": "/art/flowers-figure-480.45080dc6.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/flowers-figure-800.56d82920.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/flowers-figure-1200.bfd2e0ee.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/flowers-figure-1438.fabc545b.webp",
         "width": 1438
       }
     ]

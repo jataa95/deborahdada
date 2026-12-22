@@ -11,13 +11,12 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="page about">
-      <h1>She turns it round, and there you are.</h1>
+      <h1>Deborah Dada paints on whatever will hold still.</h1>
       <div className="about-grid">
         <Picture name="artist-mono" alt="Deborah holding her black and white portrait, Half Lit, in front of an ochre and red wall." sizes="(min-width: 900px) 40vw, 92vw" eager />
         <div className="about-text">
-          <p className="about-lead">Deborah Dada is a visual artist and muralist.</p>
           <p>
-            She paints faces more than anything: eyes closed, half submerged, half lit, or staring straight back. Between
+            Deborah is a visual artist and muralist. She paints faces more than anything: eyes closed, half submerged, half lit, or staring straight back. Between
             them come night cabins, wet streets and flowers on a windowsill.
           </p>
           <p>
@@ -34,7 +33,7 @@ export default function AboutPage() {
             <div><dt>Available for</dt><dd>Originals, prints, commissions</dd></div>
             <div><dt>Instagram</dt><dd><a href={site.instagram}>@{site.handle}</a></dd></div>
           </dl>
-          <Link href="/#contact" className="button">Message Deborah</Link>
+          <Link href="/#contact" className="action">Message Deborah</Link>
         </div>
       </div>
       <div className="about-pair">

@@ -3,9 +3,9 @@ import Link from "next/link";
 export default function NotFound() {
   return (
     <div className="page lost">
-      <h1>Nothing on this side.</h1>
-      <p>That page doesn&rsquo;t exist. The paintings are all still here.</p>
-      <Link href="/work" className="button">See the work</Link>
+      <h1>Bare wall.</h1>
+      <p>Nothing hangs at this address.</p>
+      <Link href="/work" className="action">See the paintings</Link>
     </div>
   );
 }

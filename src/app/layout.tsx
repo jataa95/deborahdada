@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Covered_By_Your_Grace, Dela_Gothic_One, Hanken_Grotesk } from "next/font/google";
-import { Footer, Header } from "@/components/Chrome";
+import { Bodoni_Moda, Instrument_Sans } from "next/font/google";
+import Link from "next/link";
+import { Header } from "@/components/Header";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const display = Dela_Gothic_One({ weight: "400", subsets: ["latin"], variable: "--font-display" });
-const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-body" });
-const hand = Covered_By_Your_Grace({ weight: "400", subsets: ["latin"], variable: "--font-hand" });
+const display = Bodoni_Moda({ subsets: ["latin"], axes: ["opsz"], variable: "--font-display" });
+const body = Instrument_Sans({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -16,16 +16,26 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#dfa63f" };
+export const viewport: Viewport = { themeColor: "#4d0c1b" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable} ${hand.variable}`}>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
         <a href="#main" className="skip">Skip to content</a>
         <Header />
         <main id="main">{children}</main>
-        <Footer />
+        <footer className="footer">
+          <Link href="/" className="footer-mark" aria-label="Deborah Dada, home">DADA</Link>
+          <div>
+            <p>&copy; {site.name}</p>
+            <ul>
+              <li><a href={site.instagram}>Instagram</a></li>
+              <li><a href={site.tiktok}>TikTok</a></li>
+              <li><a href={site.threads}>Threads</a></li>
+            </ul>
+          </div>
+        </footer>
       </body>
     </html>
   );

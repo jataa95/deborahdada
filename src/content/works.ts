@@ -16,13 +16,14 @@ export type Work = {
   /** File name in /public/reveals, without extension. */
   reveal: string;
   revealSize: [number, number];
-  /** Colour of the wall this painting hangs on. */
-  wall: string;
-  /** Text colour that is legible on that wall. */
-  on: "ink" | "paper";
+  /** Deep colour taken from the painting, used behind it. Ivory text must stay legible on it. */
+  tone: string;
+  /** Height on the home page wall, in svh. Bigger paintings hang bigger. */
+  hang: number;
+  /** Point to crop to for close-ups, as x and y percentages. */
+  focus: [number, number];
 };
 
-// Order matters: it decides how the rows on /work pack together.
 export const works: Work[] = [
   {
     slug: "blossom-season",
@@ -34,8 +35,9 @@ export const works: Work[] = [
     line: "Crimson skin, eyes closed, chin lifted into the light. Fifty hours of work, by her own count.",
     reveal: "crimson",
     revealSize: [540, 960],
-    wall: "#c9c8c2",
-    on: "ink",
+    tone: "#4d0c1b",
+    hang: 64,
+    focus: [48, 27],
   },
   {
     slug: "surfacing",
@@ -47,8 +49,9 @@ export const works: Work[] = [
     line: "Green water closes over everything except the brow, the nose and one very red mouth.",
     reveal: "emerald",
     revealSize: [540, 960],
-    wall: "#ef9a7b",
-    on: "ink",
+    tone: "#0c3426",
+    hang: 50,
+    focus: [30, 43],
   },
   {
     slug: "holding-the-moon",
@@ -60,8 +63,9 @@ export const works: Work[] = [
     line: "A whole night sky on the inside of a tray, with two blue hands wrapped around the moon.",
     reveal: "moon",
     revealSize: [540, 960],
-    wall: "#e9cf4a",
-    on: "ink",
+    tone: "#0e1533",
+    hang: 44,
+    focus: [55, 24],
   },
   {
     slug: "yellow-by-the-window",
@@ -74,8 +78,9 @@ export const works: Work[] = [
     line: "Sun through a window, sea behind the glass, and petals laid on thick enough to cast shadows.",
     reveal: "flowers",
     revealSize: [540, 960],
-    wall: "#1d4f78",
-    on: "paper",
+    tone: "#11354f",
+    hang: 58,
+    focus: [52, 34],
   },
   {
     slug: "someone-is-home",
@@ -87,8 +92,9 @@ export const works: Work[] = [
     line: "Every window is lit. Smoke from the chimney, a path through the grass, a moon doing the rest.",
     reveal: "cottage",
     revealSize: [540, 832],
-    wall: "#12342d",
-    on: "paper",
+    tone: "#0d2b25",
+    hang: 54,
+    focus: [52, 58],
   },
   {
     slug: "gold-on-a-plate",
@@ -100,8 +106,9 @@ export const works: Work[] = [
     line: "A face made of nothing but gold, rust and white, looking up from the bottom of a plate.",
     reveal: "plate",
     revealSize: [540, 960],
-    wall: "#e07a3d",
-    on: "ink",
+    tone: "#2e1b0d",
+    hang: 36,
+    focus: [45, 42],
   },
   {
     slug: "blowing-a-kiss",
@@ -114,8 +121,9 @@ export const works: Work[] = [
     line: "Knitted hat, red jacket, full pucker. Even the zip gets the thick-paint treatment.",
     reveal: "children",
     revealSize: [540, 960],
-    wall: "#3a2140",
-    on: "paper",
+    tone: "#430c18",
+    hang: 54,
+    focus: [55, 42],
   },
   {
     slug: "sideways-glance",
@@ -128,8 +136,9 @@ export const works: Work[] = [
     line: "A butterfly on the cheek, white shards scattered behind, and a look that lasts a second too long.",
     reveal: "children",
     revealSize: [540, 960],
-    wall: "#2b6f9c",
-    on: "paper",
+    tone: "#1a3040",
+    hang: 54,
+    focus: [55, 42],
   },
   {
     slug: "between-them",
@@ -141,8 +150,9 @@ export const works: Work[] = [
     line: "Two men blur into the sofa. She is the only one in focus, and she is hiding her face.",
     reveal: "waiting",
     revealSize: [540, 924],
-    wall: "#3b2a22",
-    on: "paper",
+    tone: "#28281a",
+    hang: 34,
+    focus: [50, 45],
   },
   {
     slug: "half-lit",
@@ -154,8 +164,9 @@ export const works: Work[] = [
     line: "No colour at all. Just black, white, and paint pushed around until it looks back at you.",
     reveal: "mono",
     revealSize: [540, 960],
-    wall: "#a34338",
-    on: "paper",
+    tone: "#1b1b1e",
+    hang: 44,
+    focus: [42, 38],
   },
   {
     slug: "the-hill-that-moves",
@@ -167,8 +178,9 @@ export const works: Work[] = [
     line: "A hill that breaks like a wave. The smallest canvas here, small enough to hold in two hands.",
     reveal: "wave",
     revealSize: [540, 960],
-    wall: "#b3202a",
-    on: "paper",
+    tone: "#0f3448",
+    hang: 32,
+    focus: [50, 28],
   },
   {
     slug: "where-the-light-gets-in",
@@ -180,8 +192,9 @@ export const works: Work[] = [
     line: "A dark green room, one open door, and someone small sitting exactly where the light lands.",
     reveal: "doorway",
     revealSize: [540, 960],
-    wall: "#e7b3a6",
-    on: "ink",
+    tone: "#0a2d2b",
+    hang: 30,
+    focus: [62, 58],
   },
   {
     slug: "kiosk-in-the-rain",
@@ -193,10 +206,10 @@ export const works: Work[] = [
     line: "A yellow coat, a lit kiosk, headlights coming. The rest of the street has dissolved into rain.",
     reveal: "street",
     revealSize: [540, 960],
-    wall: "#f0bd3a",
-    on: "ink",
+    tone: "#0c3b49",
+    hang: 30,
+    focus: [78, 62],
   },
 ];
 
 export const bySlug = (slug: string) => works.find((w) => w.slug === slug);
-export const numberOf = (w: Work) => String(works.indexOf(w) + 1).padStart(2, "0");

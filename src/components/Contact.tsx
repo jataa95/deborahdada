@@ -76,7 +76,7 @@ export function ContactForm({ preset }: { preset?: string }) {
           {message}
         </p>
       </div>
-      <button type="submit" className="button">
+      <button type="submit" className="action">
         Copy and open Instagram
       </button>
       <p className="form-status" role="status">

@@ -28,9 +28,7 @@ export function Zoom({ work, children }: { work: Work; children: React.ReactNode
     <>
       <button type="button" className="zoom-open" onClick={show} aria-label={`Look closer at ${work.title}`}>
         {children}
-      </button>
-      <button type="button" className="button" onClick={show}>
-        Look closer
+        <span aria-hidden="true">Look closer</span>
       </button>
       <dialog ref={dialog} className="zoom" onClose={() => setOpen(false)} aria-label={`${work.title}, full size`}>
         <div
@@ -63,7 +61,7 @@ export function Zoom({ work, children }: { work: Work; children: React.ReactNode
             />
           )}
         </div>
-        <button type="button" className="button zoom-close" onClick={() => dialog.current?.close()}>
+        <button type="button" className="zoom-close" onClick={() => dialog.current?.close()}>
           Close
         </button>
       </dialog>

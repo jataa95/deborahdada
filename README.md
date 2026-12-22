@@ -12,12 +12,16 @@ npm run dev
 
 ## The idea
 
-Deborah opens every video with the back of a canvas, then turns it round. The site does the same: paintings
-arrive back-first and turn to face you, and the details of each one are written on its back.
+Her surname makes a four-letter masthead. On the cover it runs behind the figure in each painting, like a magazine.
+Below that, the home page is one long gallery wall you walk along by scrolling. Every painting page is set in a deep
+colour taken from that painting.
+
+To put another painting on the cover, make a transparent cut-out of its subject at the same size and position as the
+painting, save it in `src/art` as `<name>-figure.webp`, and add it to `slides` in `src/components/Cover.tsx`.
 
 ## Where things live
 
-- `src/content/works.ts`: every painting (title, line, medium, year, wall colour, order)
+- `src/content/works.ts`: every painting (title, line, medium, year, background colour, size on the wall, order)
 - `src/content/site.ts`: name, bio line, social links
 - `src/art/`: master images of the paintings and photos of Deborah (not served)
 - `public/art/`: the WebP files the site serves, made by `npm run images`
