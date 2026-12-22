@@ -2,6 +2,7 @@
 
 import { useCallback, useRef, useState } from "react";
 import type { Work } from "@/content/works";
+import { art, fullSize } from "./Picture";
 
 /** Full-screen, full-resolution view. Drag or scroll to move across the paint. */
 export function Zoom({ work, children }: { work: Work; children: React.ReactNode }) {
@@ -21,7 +22,8 @@ export function Zoom({ work, children }: { work: Work; children: React.ReactNode
     if (img && p) p.scrollTo((p.scrollWidth - p.clientWidth) / 2, (p.scrollHeight - p.clientHeight) / 3);
   }, []);
 
-  const ratio = work.image.width / work.image.height;
+  const { width, height } = art(work.image);
+  const ratio = width / height;
   return (
     <>
       <button type="button" className="zoom-open" onClick={show} aria-label={`Look closer at ${work.title}`}>
@@ -49,16 +51,15 @@ export function Zoom({ work, children }: { work: Work; children: React.ReactNode
           onPointerCancel={() => (drag.current = null)}
         >
           {open && (
-            // The untouched file, so the brushwork is not recompressed.
             // eslint-disable-next-line @next/next/no-img-element
             <img
-              src={work.image.src}
+              src={fullSize(work.image)}
               alt={work.alt}
-              width={work.image.width}
-              height={work.image.height}
+              width={width}
+              height={height}
               draggable={false}
               ref={centre}
-              style={{ width: `max(${work.image.width}px, 110vw, ${Math.round(110 * ratio)}vh)` }}
+              style={{ width: `max(${width}px, 110vw, ${Math.round(110 * ratio)}vh)` }}
             />
           )}
         </div>

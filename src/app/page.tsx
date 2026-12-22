@@ -1,10 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Suspense } from "react";
-import artist from "@/art/artist-emerald.jpg";
 import { ContactForm, PresetContactForm } from "@/components/Contact";
 import { Flip } from "@/components/Flip";
 import { Hero } from "@/components/Hero";
+import { art, Picture } from "@/components/Picture";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/content/site";
 import { bySlug, works } from "@/content/works";
@@ -19,7 +18,7 @@ export default function Home() {
       <Hero />
 
       <section className="intro">
-        <Image src={artist} alt="Deborah Dada smiling beside her green painting, Surfacing." sizes="(min-width: 900px) 34vw, 90vw" />
+        <Picture name="artist-emerald" alt="Deborah Dada smiling beside her green painting, Surfacing." sizes="(min-width: 900px) 34vw, 90vw" />
         <div>
           <h2>&ldquo;I just want the world to see my art.&rdquo;</h2>
           <p>
@@ -36,7 +35,8 @@ export default function Home() {
 
       <div className="rooms">
         {rooms.map((work) => {
-          const ratio = work.image.width / work.image.height;
+          const { width, height } = art(work.image);
+          const ratio = width / height;
           return (
             <section
               key={work.slug}

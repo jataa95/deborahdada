@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ViewTransition } from "react";
 import { Flip } from "@/components/Flip";
+import { art, fullSize } from "@/components/Picture";
 import { Reveal } from "@/components/Reveal";
 import { Zoom } from "@/components/Zoom";
 import { bySlug, numberOf, works } from "@/content/works";
@@ -18,11 +19,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const work = bySlug((await params).slug);
   if (!work) return {};
-  const { src, width, height } = work.image;
+  const { width, height } = art(work.image);
   return {
     title: work.title,
     description: work.line,
-    openGraph: { title: work.title, description: work.line, images: [{ url: src, width, height, alt: work.alt }] },
+    openGraph: { title: work.title, description: work.line, images: [{ url: fullSize(work.image), width, height, alt: work.alt }] },
   };
 }
 
@@ -32,7 +33,8 @@ export default async function PaintingPage({ params }: Props) {
   const i = works.indexOf(work);
   const previous = works[(i - 1 + works.length) % works.length];
   const next = works[(i + 1) % works.length];
-  const ratio = work.image.width / work.image.height;
+  const { width, height } = art(work.image);
+  const ratio = width / height;
 
   return (
     <article className={`painting on-${work.on}`} style={{ background: work.wall, "--ratio": ratio } as React.CSSProperties}>

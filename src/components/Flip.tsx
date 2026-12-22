@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { numberOf, type Work } from "@/content/works";
+import { art, Picture } from "./Picture";
 
 type Props = {
   work: Work;
@@ -44,7 +44,7 @@ export function Flip({ work, sizes, eager, turned, onView }: Props) {
   }, [onView]);
 
   const showBack = turned ?? face === "back";
-  const { width, height } = work.image;
+  const { width, height } = art(work.image);
 
   return (
     <div
@@ -56,14 +56,7 @@ export function Flip({ work, sizes, eager, turned, onView }: Props) {
     >
       <div className="flip-body">
         <div className="flip-front">
-          <Image
-            src={work.image}
-            alt={work.alt}
-            sizes={sizes}
-            quality={88}
-            loading={eager ? "eager" : "lazy"}
-            fetchPriority={eager ? "high" : undefined}
-          />
+          <Picture name={work.image} alt={work.alt} sizes={sizes} eager={eager} />
         </div>
         <div className="flip-back" aria-hidden={!showBack}>
           <div className="flip-label">

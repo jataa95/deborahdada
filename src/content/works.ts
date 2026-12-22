@@ -1,17 +1,4 @@
-import type { StaticImageData } from "next/image";
-import butterfly from "@/art/butterfly.jpg";
-import child from "@/art/child.jpg";
-import cottage from "@/art/cottage.jpg";
-import crimson from "@/art/crimson.jpg";
-import doorway from "@/art/doorway.jpg";
-import emerald from "@/art/emerald.jpg";
-import flowers from "@/art/flowers.jpg";
-import mono from "@/art/mono.jpg";
-import moon from "@/art/moon.webp";
-import plate from "@/art/plate.webp";
-import street from "@/art/street.jpg";
-import waiting from "@/art/waiting.jpg";
-import wave from "@/art/wave.jpg";
+import type { ImageName } from "@/components/Picture";
 
 export type Surface = "canvas" | "board" | "tray" | "plate";
 
@@ -19,7 +6,7 @@ export type Work = {
   slug: string;
   /** Working titles. Replace with Deborah's own. */
   title: string;
-  image: StaticImageData;
+  image: ImageName;
   alt: string;
   surface: Surface;
   medium: string;
@@ -40,7 +27,7 @@ export const works: Work[] = [
   {
     slug: "blossom-season",
     title: "Blossom Season",
-    image: crimson,
+    image: "crimson",
     alt: "Profile of a person with crimson skin, closed eyes and a full black afro, wearing a cream collared jacket beside flowering branches on gold.",
     surface: "canvas",
     medium: "Paint on canvas",
@@ -53,7 +40,7 @@ export const works: Work[] = [
   {
     slug: "surfacing",
     title: "Surfacing",
-    image: emerald,
+    image: "emerald",
     alt: "A face with closed eyes and red lips rising out of thick green and white strokes that read as water.",
     surface: "canvas",
     medium: "Paint on canvas",
@@ -66,7 +53,7 @@ export const works: Work[] = [
   {
     slug: "holding-the-moon",
     title: "Holding the Moon",
-    image: moon,
+    image: "moon",
     alt: "A figure painted in blue wraps both hands around a glowing yellow moon against a starry black sky, on the inside of a rounded tray.",
     surface: "tray",
     medium: "Paint on a tray",
@@ -79,7 +66,7 @@ export const works: Work[] = [
   {
     slug: "yellow-by-the-window",
     title: "Yellow by the Window",
-    image: flowers,
+    image: "flowers",
     alt: "Yellow flowers with red centres in a glass vase on a sunlit windowsill, blue sea outside.",
     surface: "canvas",
     medium: "Paint on canvas",
@@ -93,7 +80,7 @@ export const works: Work[] = [
   {
     slug: "someone-is-home",
     title: "Someone Is Home",
-    image: cottage,
+    image: "cottage",
     alt: "A log cabin with every window lit, under a green night sky with a full moon, a path and a small pond.",
     surface: "canvas",
     medium: "Paint on canvas",
@@ -106,7 +93,7 @@ export const works: Work[] = [
   {
     slug: "gold-on-a-plate",
     title: "Gold on a Plate",
-    image: plate,
+    image: "plate",
     alt: "A face built from gold, orange and white strokes on the black interior of a round plate.",
     surface: "plate",
     medium: "Paint on a plate",
@@ -119,7 +106,7 @@ export const works: Work[] = [
   {
     slug: "blowing-a-kiss",
     title: "Blowing a Kiss",
-    image: child,
+    image: "child",
     alt: "A small child in a knitted white hat and red zip jacket puckers their lips.",
     surface: "board",
     medium: "Paint on board",
@@ -133,7 +120,7 @@ export const works: Work[] = [
   {
     slug: "sideways-glance",
     title: "Sideways Glance",
-    image: butterfly,
+    image: "butterfly",
     alt: "A person with yellow hair and a blue and white butterfly on their cheek looks back over one shoulder.",
     surface: "board",
     medium: "Paint on board",
@@ -147,7 +134,7 @@ export const works: Work[] = [
   {
     slug: "between-them",
     title: "Between Them",
-    image: waiting,
+    image: "waiting",
     alt: "A woman in a gold skirt covers her face with her hands on a sofa, between two blurred men in suits.",
     surface: "canvas",
     medium: "Oil on canvas",
@@ -160,7 +147,7 @@ export const works: Work[] = [
   {
     slug: "half-lit",
     title: "Half Lit",
-    image: mono,
+    image: "mono",
     alt: "A close-up face in swirling black, white and grey strokes, looking past the viewer.",
     surface: "board",
     medium: "Paint on board",
@@ -173,7 +160,7 @@ export const works: Work[] = [
   {
     slug: "the-hill-that-moves",
     title: "The Hill That Moves",
-    image: wave,
+    image: "wave",
     alt: "A dark blue hill shaped like a breaking wave above a green shoreline and open blue water.",
     surface: "canvas",
     medium: "Paint on canvas",
@@ -186,7 +173,7 @@ export const works: Work[] = [
   {
     slug: "where-the-light-gets-in",
     title: "Where the Light Gets In",
-    image: doorway,
+    image: "doorway",
     alt: "A small figure sits hunched in a bright doorway at the end of a dark green room.",
     surface: "canvas",
     medium: "Paint on canvas",
@@ -199,7 +186,7 @@ export const works: Work[] = [
   {
     slug: "kiosk-in-the-rain",
     title: "Kiosk in the Rain",
-    image: street,
+    image: "street",
     alt: "A child in a yellow coat and red hat stands by a lit kiosk on a rain-blue street as headlights approach.",
     surface: "canvas",
     medium: "Paint on canvas",

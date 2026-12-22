@@ -38,7 +38,7 @@ export function Reveal({ work, label }: { work: Work; label: string }) {
       <video
         ref={ref}
         src={`/reveals/${work.reveal}.mp4`}
-        poster={`/reveals/${work.reveal}.jpg`}
+        poster={`/reveals/${work.reveal}.webp`}
         width={width}
         height={height}
         muted

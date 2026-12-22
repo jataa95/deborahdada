@@ -19,10 +19,12 @@ arrive back-first and turn to face you, and the details of each one are written 
 
 - `src/content/works.ts`: every painting (title, line, medium, year, wall colour, order)
 - `src/content/site.ts`: name, bio line, social links
-- `src/art/`: painting images and photos of Deborah
+- `src/art/`: master images of the paintings and photos of Deborah (not served)
+- `public/art/`: the WebP files the site serves, made by `npm run images`
 - `public/reveals/`: silent reveal clips and their posters
 
-To add a painting, put the image in `src/art`, a clip in `public/reveals`, and add an entry to `works.ts`.
+To add or replace an image, put it in `src/art` and run `npm run images`, then commit the result. For a new
+painting, also add a clip in `public/reveals` and an entry to `works.ts`.
 
 ## To confirm with Deborah
 
@@ -40,7 +42,13 @@ up to 22 frames to bring back detail and remove hands and glare. Some edges are 
 - *Blowing a Kiss* and *Sideways Glance*: about 5 to 7% off the top, where her fingers covered the board
 - *The Hill That Moves* and the other small canvases: a few percent, where the canvas edge curves
 
-Flat photos or scans would be sharper. Drop them into `src/art` under the same file names.
+Flat photos or scans would be sharper. Drop them into `src/art` under the same file names and run
+`npm run images`.
+
+## Image delivery
+
+The site does not use the Vercel image optimiser. `npm run images` makes each image at 480, 800, 1200 and full width
+as WebP, and the browser picks one. Use the `Picture` component, not `next/image`.
 
 ## Contact
 

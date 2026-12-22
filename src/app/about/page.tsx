@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import crimson from "@/art/artist-crimson.jpg";
-import flowers from "@/art/artist-flowers.jpg";
-import mono from "@/art/artist-mono.jpg";
+import { Picture } from "@/components/Picture";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
@@ -16,7 +13,7 @@ export default function AboutPage() {
     <div className="page about">
       <h1>She turns it round, and there you are.</h1>
       <div className="about-grid">
-        <Image src={mono} alt="Deborah holding her black and white portrait, Half Lit, in front of an ochre and red wall." sizes="(min-width: 900px) 40vw, 92vw" loading="eager" />
+        <Picture name="artist-mono" alt="Deborah holding her black and white portrait, Half Lit, in front of an ochre and red wall." sizes="(min-width: 900px) 40vw, 92vw" eager />
         <div className="about-text">
           <p className="about-lead">Deborah Dada is a visual artist and muralist.</p>
           <p>
@@ -41,8 +38,8 @@ export default function AboutPage() {
         </div>
       </div>
       <div className="about-pair">
-        <Image src={flowers} alt="Deborah smiling beside Yellow by the Window." sizes="(min-width: 900px) 45vw, 92vw" />
-        <Image src={crimson} alt="Deborah peeking out from behind Blossom Season, a canvas nearly as tall as she is." sizes="(min-width: 900px) 45vw, 92vw" />
+        <Picture name="artist-flowers" alt="Deborah smiling beside Yellow by the Window." sizes="(min-width: 900px) 45vw, 92vw" />
+        <Picture name="artist-crimson" alt="Deborah peeking out from behind Blossom Season, a canvas nearly as tall as she is." sizes="(min-width: 900px) 45vw, 92vw" />
       </div>
     </div>
   );

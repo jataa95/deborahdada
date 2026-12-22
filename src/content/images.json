@@ -1,0 +1,316 @@
+{
+  "artist-crimson": {
+    "width": 720,
+    "height": 1280,
+    "sources": [
+      {
+        "src": "/art/artist-crimson-480.98f21305.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/artist-crimson-720.bb54dd85.webp",
+        "width": 720
+      }
+    ]
+  },
+  "artist-emerald": {
+    "width": 720,
+    "height": 1280,
+    "sources": [
+      {
+        "src": "/art/artist-emerald-480.ff54768a.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/artist-emerald-720.1282b201.webp",
+        "width": 720
+      }
+    ]
+  },
+  "artist-flowers": {
+    "width": 576,
+    "height": 1024,
+    "sources": [
+      {
+        "src": "/art/artist-flowers-480.17df90a6.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/artist-flowers-576.736b2919.webp",
+        "width": 576
+      }
+    ]
+  },
+  "artist-mono": {
+    "width": 720,
+    "height": 1280,
+    "sources": [
+      {
+        "src": "/art/artist-mono-480.b52c3ee6.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/artist-mono-720.ccd806b7.webp",
+        "width": 720
+      }
+    ]
+  },
+  "butterfly": {
+    "width": 886,
+    "height": 1700,
+    "sources": [
+      {
+        "src": "/art/butterfly-480.16db421a.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/butterfly-886.154f3e98.webp",
+        "width": 886
+      }
+    ]
+  },
+  "child": {
+    "width": 902,
+    "height": 1700,
+    "sources": [
+      {
+        "src": "/art/child-480.4c0320c4.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/child-800.20898707.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/child-902.1f3e1239.webp",
+        "width": 902
+      }
+    ]
+  },
+  "cottage": {
+    "width": 1700,
+    "height": 1230,
+    "sources": [
+      {
+        "src": "/art/cottage-480.1505e240.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/cottage-800.cf2b448e.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/cottage-1200.a8837dd6.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/cottage-1700.ed028812.webp",
+        "width": 1700
+      }
+    ]
+  },
+  "crimson": {
+    "width": 926,
+    "height": 1800,
+    "sources": [
+      {
+        "src": "/art/crimson-480.dd62e43f.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/crimson-800.2b7da336.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/crimson-926.91f69f7b.webp",
+        "width": 926
+      }
+    ]
+  },
+  "doorway": {
+    "width": 1500,
+    "height": 870,
+    "sources": [
+      {
+        "src": "/art/doorway-480.b1364d0b.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/doorway-800.dc917243.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/doorway-1200.f0b1bc28.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/doorway-1500.8816c64f.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "emerald": {
+    "width": 1215,
+    "height": 1800,
+    "sources": [
+      {
+        "src": "/art/emerald-480.cf77a018.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/emerald-800.5380ad3b.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/emerald-1215.2ee4987c.webp",
+        "width": 1215
+      }
+    ]
+  },
+  "flowers": {
+    "width": 1438,
+    "height": 1800,
+    "sources": [
+      {
+        "src": "/art/flowers-480.ace10b55.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/flowers-800.beb7c4e6.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/flowers-1200.0ad8d035.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/flowers-1438.92f12464.webp",
+        "width": 1438
+      }
+    ]
+  },
+  "mono": {
+    "width": 1130,
+    "height": 1700,
+    "sources": [
+      {
+        "src": "/art/mono-480.3c3385be.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/mono-800.3c13b808.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/mono-1130.b56086cb.webp",
+        "width": 1130
+      }
+    ]
+  },
+  "moon": {
+    "width": 1594,
+    "height": 1500,
+    "sources": [
+      {
+        "src": "/art/moon-480.31577ad5.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/moon-800.840950a5.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/moon-1200.d1b08a18.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/moon-1594.1e328d95.webp",
+        "width": 1594
+      }
+    ]
+  },
+  "plate": {
+    "width": 1491,
+    "height": 1500,
+    "sources": [
+      {
+        "src": "/art/plate-480.f75cc9b7.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/plate-800.7771f42b.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/plate-1200.6f50b8a6.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/plate-1491.884a5605.webp",
+        "width": 1491
+      }
+    ]
+  },
+  "street": {
+    "width": 1500,
+    "height": 851,
+    "sources": [
+      {
+        "src": "/art/street-480.36abc816.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/street-800.b7307880.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/street-1200.f5885b4b.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/street-1500.5d1315fa.webp",
+        "width": 1500
+      }
+    ]
+  },
+  "waiting": {
+    "width": 1700,
+    "height": 761,
+    "sources": [
+      {
+        "src": "/art/waiting-480.cbbc2882.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/waiting-800.dd643a86.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/waiting-1200.d181dc86.webp",
+        "width": 1200
+      },
+      {
+        "src": "/art/waiting-1700.e2f29079.webp",
+        "width": 1700
+      }
+    ]
+  },
+  "wave": {
+    "width": 1292,
+    "height": 1400,
+    "sources": [
+      {
+        "src": "/art/wave-480.267c48b5.webp",
+        "width": 480
+      },
+      {
+        "src": "/art/wave-800.dc2c43b3.webp",
+        "width": 800
+      },
+      {
+        "src": "/art/wave-1292.bca2027b.webp",
+        "width": 1292
+      }
+    ]
+  }
+}

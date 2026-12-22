@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState, ViewTransition } from "react";
 import { works } from "@/content/works";
 import { Flip } from "./Flip";
+import { art } from "./Picture";
 
 export function Gallery() {
   const [allTurned, setAllTurned] = useState(false);
@@ -18,7 +19,8 @@ export function Gallery() {
       </div>
       <ul className="gallery">
         {works.map((work, i) => {
-          const ratio = work.image.width / work.image.height;
+          const { width, height } = art(work.image);
+          const ratio = width / height;
           return (
             <li key={work.slug} style={{ "--ratio": ratio, "--i": i } as React.CSSProperties}>
               <Link href={`/work/${work.slug}`}>
