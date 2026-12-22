@@ -12,11 +12,12 @@ npm run dev
 
 ## The idea
 
-The site is white and neutral, and the paintings bring all the colour. The home page opens on a curved wall: every
+The background is a seamless plaster texture (`src/textures/plaster.webp`), and the paintings bring the colour. The home page opens on a curved wall: every
 painting hangs on the inside of a cylinder with the visitor in the middle (`src/components/Panorama.tsx`). It moves on
 by itself, and can be dragged, paused, or stepped with the arrows. Her name takes the colour of the painting in front.
 
-The type is Mona Sans throughout. Always write the name in full, "Deborah Dada", never the surname alone.
+The type is Mona Sans throughout. Always write the name in full, "Deborah Dada", never the surname alone. The one
+exception is the logo in the navbar, which is `dadadeborah`.
 
 ## Where things live
 
