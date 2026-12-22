@@ -12,16 +12,15 @@ npm run dev
 
 ## The idea
 
-Her surname makes a four-letter masthead. On the cover it runs behind the figure in each painting, like a magazine.
-Below that, the home page is one long gallery wall you walk along by scrolling. Every painting page is set in a deep
-colour taken from that painting.
+The site is white and neutral, and the paintings bring all the colour. The home page opens on a curved wall: every
+painting hangs on the inside of a cylinder with the visitor in the middle (`src/components/Panorama.tsx`). It moves on
+by itself, and can be dragged, paused, or stepped with the arrows. Her name takes the colour of the painting in front.
 
-To put another painting on the cover, make a transparent cut-out of its subject at the same size and position as the
-painting, save it in `src/art` as `<name>-figure.webp`, and add it to `slides` in `src/components/Cover.tsx`.
+The type is Mona Sans throughout. Always write the name in full, "Deborah Dada", never the surname alone.
 
 ## Where things live
 
-- `src/content/works.ts`: every painting (title, line, medium, year, background colour, size on the wall, order)
+- `src/content/works.ts`: every painting (title, line, medium, year, title colour, close-up point, order)
 - `src/content/site.ts`: name, bio line, social links
 - `src/art/`: master images of the paintings and photos of Deborah (not served)
 - `public/art/`: the WebP files the site serves, made by `npm run images`

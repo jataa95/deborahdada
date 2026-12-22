@@ -1,12 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Instrument_Sans } from "next/font/google";
+import { Mona_Sans } from "next/font/google";
 import Link from "next/link";
 import { Header } from "@/components/Header";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const display = Bodoni_Moda({ subsets: ["latin"], axes: ["opsz"], variable: "--font-display" });
-const body = Instrument_Sans({ subsets: ["latin"], variable: "--font-body" });
+const sans = Mona_Sans({ subsets: ["latin"], axes: ["wdth"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -16,25 +15,26 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-export const viewport: Viewport = { themeColor: "#4d0c1b" };
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" className={`${sans.variable}`}>
       <body>
         <a href="#main" className="skip">Skip to content</a>
         <Header />
         <main id="main">{children}</main>
         <footer className="footer">
-          <Link href="/" className="footer-mark" aria-label="Deborah Dada, home">DADA</Link>
-          <div>
-            <p>&copy; {site.name}</p>
-            <ul>
-              <li><a href={site.instagram}>Instagram</a></li>
-              <li><a href={site.tiktok}>TikTok</a></li>
-              <li><a href={site.threads}>Threads</a></li>
-            </ul>
-          </div>
+          <Link href="/">{site.name}</Link>
+          <ul>
+            <li><Link href="/work">Paintings</Link></li>
+            <li><Link href="/about">About</Link></li>
+          </ul>
+          <ul>
+            <li><a href={site.instagram}>Instagram</a></li>
+            <li><a href={site.tiktok}>TikTok</a></li>
+            <li><a href={site.threads}>Threads</a></li>
+          </ul>
         </footer>
       </body>
     </html>

@@ -16,10 +16,8 @@ export type Work = {
   /** File name in /public/reveals, without extension. */
   reveal: string;
   revealSize: [number, number];
-  /** Deep colour taken from the painting, used behind it. Ivory text must stay legible on it. */
-  tone: string;
-  /** Height on the home page wall, in svh. Bigger paintings hang bigger. */
-  hang: number;
+  /** Strong colour taken from the painting. Titles use it on white, so keep it at 3:1 or darker. */
+  colour: string;
   /** Point to crop to for close-ups, as x and y percentages. */
   focus: [number, number];
 };
@@ -35,8 +33,7 @@ export const works: Work[] = [
     line: "Crimson skin, eyes closed, chin lifted into the light. Fifty hours of work, by her own count.",
     reveal: "crimson",
     revealSize: [540, 960],
-    tone: "#4d0c1b",
-    hang: 64,
+    colour: "#c2183c",
     focus: [48, 27],
   },
   {
@@ -49,8 +46,7 @@ export const works: Work[] = [
     line: "Green water closes over everything except the brow, the nose and one very red mouth.",
     reveal: "emerald",
     revealSize: [540, 960],
-    tone: "#0c3426",
-    hang: 50,
+    colour: "#0b8038",
     focus: [30, 43],
   },
   {
@@ -63,8 +59,7 @@ export const works: Work[] = [
     line: "A whole night sky on the inside of a tray, with two blue hands wrapped around the moon.",
     reveal: "moon",
     revealSize: [540, 960],
-    tone: "#0e1533",
-    hang: 44,
+    colour: "#1d3fbb",
     focus: [55, 24],
   },
   {
@@ -78,8 +73,7 @@ export const works: Work[] = [
     line: "Sun through a window, sea behind the glass, and petals laid on thick enough to cast shadows.",
     reveal: "flowers",
     revealSize: [540, 960],
-    tone: "#11354f",
-    hang: 58,
+    colour: "#c96f00",
     focus: [52, 34],
   },
   {
@@ -92,8 +86,7 @@ export const works: Work[] = [
     line: "Every window is lit. Smoke from the chimney, a path through the grass, a moon doing the rest.",
     reveal: "cottage",
     revealSize: [540, 832],
-    tone: "#0d2b25",
-    hang: 54,
+    colour: "#0f6b52",
     focus: [52, 58],
   },
   {
@@ -106,8 +99,7 @@ export const works: Work[] = [
     line: "A face made of nothing but gold, rust and white, looking up from the bottom of a plate.",
     reveal: "plate",
     revealSize: [540, 960],
-    tone: "#2e1b0d",
-    hang: 36,
+    colour: "#a8580a",
     focus: [45, 42],
   },
   {
@@ -121,8 +113,7 @@ export const works: Work[] = [
     line: "Knitted hat, red jacket, full pucker. Even the zip gets the thick-paint treatment.",
     reveal: "children",
     revealSize: [540, 960],
-    tone: "#430c18",
-    hang: 54,
+    colour: "#a5122f",
     focus: [55, 42],
   },
   {
@@ -136,8 +127,7 @@ export const works: Work[] = [
     line: "A butterfly on the cheek, white shards scattered behind, and a look that lasts a second too long.",
     reveal: "children",
     revealSize: [540, 960],
-    tone: "#1a3040",
-    hang: 54,
+    colour: "#9a5a14",
     focus: [55, 42],
   },
   {
@@ -150,8 +140,7 @@ export const works: Work[] = [
     line: "Two men blur into the sofa. She is the only one in focus, and she is hiding her face.",
     reveal: "waiting",
     revealSize: [540, 924],
-    tone: "#28281a",
-    hang: 34,
+    colour: "#76730f",
     focus: [50, 45],
   },
   {
@@ -164,8 +153,7 @@ export const works: Work[] = [
     line: "No colour at all. Just black, white, and paint pushed around until it looks back at you.",
     reveal: "mono",
     revealSize: [540, 960],
-    tone: "#1b1b1e",
-    hang: 44,
+    colour: "#2a2a2d",
     focus: [42, 38],
   },
   {
@@ -178,8 +166,7 @@ export const works: Work[] = [
     line: "A hill that breaks like a wave. The smallest canvas here, small enough to hold in two hands.",
     reveal: "wave",
     revealSize: [540, 960],
-    tone: "#0f3448",
-    hang: 32,
+    colour: "#0a78a0",
     focus: [50, 28],
   },
   {
@@ -192,8 +179,7 @@ export const works: Work[] = [
     line: "A dark green room, one open door, and someone small sitting exactly where the light lands.",
     reveal: "doorway",
     revealSize: [540, 960],
-    tone: "#0a2d2b",
-    hang: 30,
+    colour: "#0a746d",
     focus: [62, 58],
   },
   {
@@ -206,8 +192,7 @@ export const works: Work[] = [
     line: "A yellow coat, a lit kiosk, headlights coming. The rest of the street has dissolved into rain.",
     reveal: "street",
     revealSize: [540, 960],
-    tone: "#0c3b49",
-    hang: 30,
+    colour: "#0a7ca8",
     focus: [78, 62],
   },
 ];

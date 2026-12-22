@@ -52,23 +52,3 @@ export function Film({ work }: { work: Work }) {
     </button>
   );
 }
-
-/** A programme of clips: pick a title, watch that one. */
-export function Films({ works, children }: { works: Work[]; children: React.ReactNode }) {
-  const [active, setActive] = useState(0);
-  return (
-    <section className="films">
-      <div className="films-text">{children}</div>
-      <Film key={works[active].slug} work={works[active]} />
-      <ul className="films-list">
-        {works.map((work, i) => (
-          <li key={work.slug}>
-            <button type="button" aria-pressed={i === active} onClick={() => setActive(i)}>
-              {work.title}
-            </button>
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
-}

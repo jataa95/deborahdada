@@ -35,31 +35,29 @@ export default async function PaintingPage({ params }: Props) {
   const ratio = width / height;
 
   return (
-    <article className="painting" style={{ background: work.tone, "--ratio": ratio } as React.CSSProperties}>
-      <div className="painting-main" data-shape={ratio > 1.2 ? "wide" : "tall"}>
-        <div className="painting-art">
-          <Zoom work={work}>
-            <ViewTransition name={`work-${work.slug}`}>
-              <Picture name={work.image} alt={work.alt} sizes="(min-width: 900px) 65vw, 92vw" eager />
-            </ViewTransition>
-          </Zoom>
-        </div>
-        <h1>{work.title}</h1>
+    <article className="painting" style={{ "--colour": work.colour, "--ratio": ratio } as React.CSSProperties}>
+      <div className="painting-main" data-shape={ratio > 2 ? "wide" : "tall"}>
+        <Zoom work={work}>
+          <ViewTransition name={`work-${work.slug}`}>
+            <Picture name={work.image} alt={work.alt} sizes="(min-width: 900px) 70vw, 92vw" priority />
+          </ViewTransition>
+        </Zoom>
         <div className="painting-text">
+          <h1>{work.title}</h1>
           <p>{work.line}</p>
           <p>
             {work.medium}
             {work.year ? `, ${work.year}` : ""}
           </p>
-          <Link href={`/?painting=${work.slug}#contact`} className="action">Ask about this painting</Link>
+          <Link href={`/?painting=${work.slug}#contact`} className="button">Ask about this painting</Link>
         </div>
       </div>
       <div className="painting-more">
-        <Detail work={work} zoom={ratio > 1.2 ? 1.1 : 2.2} />
+        <Detail work={work} zoom={ratio > 1.2 ? 1.7 : 2.2} />
         <Film work={work} />
       </div>
-      <Link href={`/work/${next.slug}`} className="painting-next" style={{ background: next.tone }}>
-        <span>Next</span>
+      <Link href={`/work/${next.slug}`} className="next" style={{ "--colour": next.colour } as React.CSSProperties}>
+        <span>Next painting</span>
         <b>{next.title}</b>
         <Picture name={next.image} alt="" sizes="30vw" />
       </Link>

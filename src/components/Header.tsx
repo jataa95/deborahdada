@@ -5,9 +5,9 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { site } from "@/content/site";
 
-/** Clear at the top of the page, out of the way going down, back when you scroll up. */
+/** Steps out of the way going down, comes back when you scroll up. */
 export function Header() {
-  const path = usePathname();
+  const home = usePathname() === "/";
   const [state, setState] = useState<"top" | "hidden" | "shown">("top");
 
   useEffect(() => {
@@ -27,14 +27,14 @@ export function Header() {
     };
   }, []);
 
-  const onDark = path === "/" || path.startsWith("/work/");
   return (
-    <header className="header" data-state={state} data-dark={onDark || undefined}>
-      <Link href="/">{site.name}</Link>
+    <header className="header" data-state={state}>
+      {/* The home page opens with the name at full width, so the small one waits until you scroll. */}
+      {home && state === "top" ? <span>Visual artist<i> and muralist</i></span> : <Link href="/">{site.name}</Link>}
       <nav aria-label="Main">
         <Link href="/work">Paintings</Link>
         <Link href="/about">About</Link>
-        <Link href="/#contact">Enquire</Link>
+        <Link href="/#contact">Contact</Link>
       </nav>
     </header>
   );
